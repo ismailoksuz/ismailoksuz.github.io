@@ -1,2 +1,2 @@
-# ismail-oksuz
-My portfolio, avaliable at https://ismailoksuz.github.io/ismail-oksuz/
+# ismailoksuz.github.io
+My portfolio, available at https://ismailoksuz.github.io/
